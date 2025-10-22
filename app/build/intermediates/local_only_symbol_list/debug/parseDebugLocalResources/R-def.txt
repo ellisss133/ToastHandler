@@ -1,0 +1,6 @@
+R_DEF: Internal format may change without notice
+local
+id button_ok
+layout activity_main
+mipmap ic_launcher_round
+string app_name
